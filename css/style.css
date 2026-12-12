@@ -927,7 +927,12 @@ body {
     z-index: 0;
 }
 
-.navbar,
+.navbar
+    {
+    position: relative;
+    z-index: 100;
+}
+
 section,
 .footer {
     position: relative;
