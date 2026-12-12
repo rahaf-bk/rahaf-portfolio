@@ -1,0 +1,41 @@
+:root{
+    --color-primary:#2563EB;
+    --color-primary-light:#CBEAFE;
+
+    --color-heading:#172033;
+    --color-text:#64748B;
+
+    --color-background:#F8FAFC;
+    --color-surface:#FFFF;
+    --color-border:#E2E8F0;
+
+    --font-primary:"Segoe UI";
+    --font-heading:"Segoe UI";
+    --font-code:"Consolas",monospace;
+
+    --radius-small:8px;
+    --radius-medium:14px;
+    --radius-large:24px;
+
+    --transition-fast:0.3s ease;
+
+
+}
+/* Dark Mode */
+
+body.dark-mode {
+    --color-primary: #60A5FA;
+    --color-primary-light: #1D293B;
+
+    --color-heading: #F8FAFC;
+    --color-text: #94A3B8;
+
+    --color-background: #090D19;
+    --color-surface: #111B2D;
+    --color-border: #263449;
+}
+body.dark-mode .btn-secondary {
+    background-color: #FFFFFF;
+    color: #172033;
+    border-color: #FFFFFF;
+}

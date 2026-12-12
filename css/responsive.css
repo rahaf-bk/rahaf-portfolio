@@ -1,0 +1,270 @@
+/* ==============================
+   RESPONSIVE NAVBAR
+============================== */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 26px;
+    color: var(--color-heading);
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    .navbar nav {
+        position: relative;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        gap: 15px;
+      
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-medium);
+    }
+     .theme-toggle{
+    margin-left: auto;
+}
+
+    .nav-links.active{
+        display: flex;
+    }
+    .menu-toggle {
+        display: block;
+        margin-left: 0;
+    }
+}
+    
+/*=============================
+   RESPONSIVE HERO
+============================== */
+
+@media (max-width: 768px) {
+    .skill-category:last-child{
+        width: 100%;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero-intro h1 {
+        font-size: 36px;
+    }
+
+    .hero-intro h2 {
+        font-size: 18px;
+    }
+
+    .hero-dashboard {
+        width: 100%;
+    }
+    .dashboard-card{
+        padding: 20px;
+        min-height: 120px;
+    }
+    .dashboard-card h3{
+        font-size: 15px;
+    }
+    .dashboard-card p{
+        font-size: 16px;
+    }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .hero {
+        padding: 80px 5%;
+    }
+
+    .hero-content {
+        gap: 35px;
+    }
+
+    .hero-intro h1 {
+        font-size: 40px;
+    }
+
+    .dashboard-card {
+        padding: 20px;
+    }
+}
+/* ABOUT RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .about {
+        padding: 60px 6%;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .section-header h2 {
+        font-size: 30px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-text,
+    .about-info {
+        padding: 22px;
+    }
+}
+@media (max-width: 768px) {
+
+    .skills {
+        padding: 60px 6%;
+    }
+
+    .skills .section-header h2 {
+        font-size: 30px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .skill-category {
+        padding: 25px;
+        border-radius: 28px;
+    }
+
+    .skill-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 22px;
+    }
+
+    .skill-heading h3 {
+        font-size: 18px;
+    }
+
+    .skill-list span {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+}
+/* Projects Responsive */
+
+@media (max-width: 768px) {
+
+    .projects {
+        padding: 60px 6%;
+    }
+
+    .projects .section-header h2 {
+        font-size: 30px;
+    }
+
+    .projects-message {
+        padding: 35px 22px;
+        border-radius: 25px;
+    }
+
+    .projects-message h3 {
+        font-size: 23px;
+    }
+
+    .projects-message p {
+        font-size: 15px;
+    }
+
+    .projects-tags {
+        gap: 8px;
+    }
+
+    .projects-tags span {
+        padding: 9px 15px;
+        font-size: 13px;
+    }
+
+    .projects-message small {
+        font-size: 12px;
+    }
+}
+/* Contact Responsive */
+
+@media (max-width: 768px) {
+
+    .contact {
+        padding: 60px 6%;
+    }
+
+    .contact .section-header h2 {
+        font-size: 30px;
+    }
+
+    .contact-intro h3 {
+        font-size: 22px;
+    }
+
+    .contact-intro p {
+        font-size: 15px;
+    }
+
+    .contact-links {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .contact-card {
+        flex-direction: row;
+        justify-content: flex-start;
+        text-align: left;
+        padding: 22px;
+        border-radius: 20px;
+    }
+
+    .contact-icon {
+        flex-shrink: 0;
+    }
+}
+/* Footer Responsive */
+
+@media (max-width: 768px) {
+
+    .footer {
+        padding: 35px 6% 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .footer-links {
+        gap: 18px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        font-size: 12px;
+    }
+}
