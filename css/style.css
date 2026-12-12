@@ -95,7 +95,12 @@ background-size: 40px 40px;
 background-color: var(--color-primary-light);
 transform: rotate(15deg);
 }
-
+.theme-toggle:focus{
+    outline:none;
+}
+.theme-toggle:active{
+    background-color: var(--color-surface);
+}
 /* ==============================
    HERO SECTION
 ============================== */
